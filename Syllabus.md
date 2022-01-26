@@ -57,7 +57,7 @@ Code that we create in class (as well as this syllabus) will be published on the
 For this class, there will a number of short projects, a midterm critique, and a final project that you will present to the class.  The grading breakdown is as follows:
 
 * Everyone needs to show up and participate in class (25%).  More than three unexcused absences will lose you a letter grade.
-* Everyone needs to complete four short works, presented in class and published online on the day they are due (40%).
+* Everyone needs to complete four short projects, presented in class and published online on the day they are due (40%).
 * Everyone needs to complete a midterm critique where they present a sketch of their final project (10%).
 * Everyone needs to create a final sound-based project.  This project a piece of software, a piece of hardware, a piece of music, an installation, or anything in between (25%).
 
@@ -68,6 +68,41 @@ If you are student with a disability who is requesting accommodations, please co
 **Class Schedule**
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
+
+**Week 1 (1/26):** 
+
+**Week 2 (2/2):** 
+
+**Week 3 (2/9):** 
+
+**Week 4 (2/16):** 
+
+**Week 5 (2/23):** 
+
+**Week 6 (3/2):** 
+
+**Week 7 (3/9):** MIDTERM CRIT
+
+**Week 8 (3/23):** 
+
+**Week 9 (3/30):** 
+
+**Week 10 (4/6):** 
+
+**Week 11 (4/13):** 
+
+**Week 12 (4/20):** 
+
+**Week 13 (4/27):** 
+
+**Week 14 (5/4):** 
+
+**FINAL PRESENTATION (5/11)**
+
+Enjoy the class!
+
+return [[Home]].
+
 
 **Week 1 (9/8):** Introduction to the class.  Introduction to sound and contemporary audio technology. Crash course in psychoacoustics and musical informatics.
 
