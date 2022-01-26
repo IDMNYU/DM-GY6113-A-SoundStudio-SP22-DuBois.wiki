@@ -69,33 +69,33 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (1/26):** 
+**Week 1 (1/26):** Introductions. The ear and the air. The voice and the hand. The magnet and the wire. The numbers.
 
-**Week 2 (2/2):** 
+**Week 2 (2/2):** Classic synthesis. Analog synthesizers and code-based audio toolkits.
 
-**Week 3 (2/9):** 
+**Week 3 (2/9):** Sampling. Phonography, ROMplers, and granular synthesis.
 
-**Week 4 (2/16):** 
+**Week 4 (2/16):** Signal processing (time domain). Compressors, distortions, filters.
 
-**Week 5 (2/23):** 
+**Week 5 (2/23):** Interfaces and control protocols. CV/Gate, MIDI, OSC.
 
-**Week 6 (3/2):** 
+**Week 6 (3/2):** More signal processing (time domain). Modulation, delays, spatial effects.
 
 **Week 7 (3/9):** MIDTERM CRIT
 
-**Week 8 (3/23):** 
+**Week 8 (3/23):** The frequency domain. The FFT, cross-synthesis, phase vocoders.
 
-**Week 9 (3/30):** 
+**Week 9 (3/30):** More interfaces and controls. Sequencing.
 
-**Week 10 (4/6):** 
+**Week 10 (4/6):** Algorithmic and generative composition.
 
-**Week 11 (4/13):** 
+**Week 11 (4/13):**  Parametric synthesis and physical modeling
 
-**Week 12 (4/20):** 
+**Week 12 (4/20):** Synesthesia.
 
-**Week 13 (4/27):** 
+**Week 13 (4/27):** Analysis and ML audio.
 
-**Week 14 (5/4):** 
+**Week 14 (5/4):** Debugging.
 
 **FINAL PRESENTATION (5/11)**
 
@@ -103,38 +103,3 @@ Enjoy the class!
 
 return [[Home]].
 
-
-**Week 1 (9/8):** Introduction to the class.  Introduction to sound and contemporary audio technology. Crash course in psychoacoustics and musical informatics.
-
-**Week 2 (9/15):** Intro to Max/MSP, and sound synthesis. [Recording](https://nyu.zoom.us/rec/play/cp3LD2KULPNkszwXDPDai5q2lisxUMovfGy3tRTAIFLLXo2CwPS_uuNzszvOpmV4es9f8gAFYjJFtugD.P47L27KQ78ay8YWa?continueMode=true)
-
-**Week 3 (9/22):** Sampling and working digital audio files. [Recording](https://nyu.zoom.us/rec/play/ny4ZTZJRDbnrCe5ixbQ9xeS-X1t-PCjUg6UThL4O97B_hYsebDwG0DmXSe52kw1EoW4IJGAxNKmlcrmL.S7O-8HI5o3xW8yco?continueMode=true)
-
-**Week 4 (9/29):** Working with multi-channel audio and polyphony. [Recording](https://nyu.zoom.us/rec/play/Pf0_K1ecaQKNj9A9PtFWLgG4O-pMUoOCJmA3npgCFW9nSzt-Ydkag0yHHMgTXXDyABrJLvwEPx6iSzY3.Yvci1Jz584w_jwBG?continueMode=true)
-
-**Week 5 (10/6):** Sequencing and state control. [Recording P1](https://nyu.zoom.us/rec/share/ibjO836R9OrPezhK_j1WVxzKZ8BKa08VlJbZXM-4QwayxZZw7MfTWrkcJhlvw9Dz.CPeSE9aIyZhJ5Mtm?startTime=1602000110000) [Recording P2](https://nyu.zoom.us/rec/share/ibjO836R9OrPezhK_j1WVxzKZ8BKa08VlJbZXM-4QwayxZZw7MfTWrkcJhlvw9Dz.CPeSE9aIyZhJ5Mtm?startTime=1601996950000)
-
-**Week 6 (10/13):** MIDI and hardware interfaces. [Recording](https://nyu.zoom.us/rec/share/L726k7OfUJGAE1momueEC6v1yoivwTiO-5ZrYAp5YeU6VT2q9GPIAg6-6DFc49kH.pUS-pishxkFTR86Z)
-
-**Week 7 (10/20):** Midterm critique. [Recording P1](https://nyu.zoom.us/rec/play/lvP6iEwQ412dhZIqMaJGeDmYLyqJ_Ould9qstY4nS9RiLOSYAknX2JpoXOS2Jr59jLtBb1_8btZwW-Fs.xwhXEfc5h9rjqetk?autoplay=true) 
- [Recording P2](https://nyu.zoom.us/rec/play/dKyvNFLMjspkhXkyQZ66NPNF8SbBnTWpGPw1oePNnPFP0teCa58ibmCxXm1w8VrDro9wLL0gF22M1KNY.-I_Lfe2RFC4Vo_gc?autoplay=true)
-
-**Week 8 (10/27):** Time domain signal processing. [Recording](https://nyu.zoom.us/rec/play/Cr3pn8a2KjRkKpdjhETgQ8L5e0Ay6Z2A993gIIVKSgDhxQWDReZ-Xf2-NQL76-qxvujGsTThjeRwqIOn.Bc80JJmqliaAzIi1?continueMode=true)
-
-**Week 9 (11/3):** Physical modeling. [Recording](https://nyu.zoom.us/rec/play/dcJkxvBuGqbn4Cq3UjnjPwJu26jrinrjwV9kTTXmxgFGsbQQBZ6mFNbHJ5gwh0X2XnY3nOgsw1YG2Nzh.FtDdLZld6plPLDIr?continueMode=true)
-
-**Week 10 (11/10):** Frequency domain signal processing. [Recording](https://nyu.zoom.us/rec/play/zsEVKHTTNFWN7J5rR9wyPtgBTzY0KEO465QpBpwuzxIRrH79PtonWgFnRnI0ppVukAfVsBDiD2NaBQaK.Wx5sT_urHeDVspKH?continueMode=true)
-
-**Week 11 (11/17):** Code-based audio systems. [Recording](https://nyu.zoom.us/rec/share/NVTZzIjt9no0gsx_beEVuSIsU7S7FjEj0DEgi_IjiYi2BetovmxdvsED_eSsUxBf.6fyjtbwLdZ7Nr4s0)
-
-**Week 12 (11/24):** Algorithmic composition and probabilistic systems. [Recording](https://nyu.zoom.us/rec/share/t3ep8m3tcQ0uGmUqhEEbr5OcHInl8KC2BOtxWreC5rvA5NI4BvN2EoifavYVKfMw.BodmGq6shW6pvWqQ)
-
-**Week 13 (12/1):** Audio analysis systems. [Recording](https://nyu.zoom.us/rec/share/cQ9CQdeMCUB67qqelAw2rlAFRPzmjnXge2JT6uL2EzBHTK6jQsQk9dWco5uBOK6k.cH99r5jA4U6j9FoH)
-
-**Week 14 (12/8):** Debugging for the final. [Recording](https://nyu.zoom.us/rec/share/pff1G-6cVhqpUcul7_H1LlZLW-KxPDj_krMKCne7JY6HZZIgnAsPBXYOeAly0v_Z.ztqJvcr4c3ZN4FA2)
-
-**Week 15 (12/15):** FINAL PRESENTATION [Recording](https://nyu.zoom.us/rec/share/9so04xlQzALNKqOUUdnfZoyFP0wOq2LstcyzMB-Q31qgjE6McOtb5b8zGjD6Isf8.8xTMna0ALkDs2bOI)
-
-Enjoy the class!
-
-return [[Home]].
