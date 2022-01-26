@@ -6,6 +6,10 @@ _Assignments_:
 
 Listen to some [[music]].
 
+_Facilities resources_:
+
+[The IDM Audio Lab](https://idmnyu.github.io/audiolab/)
+
 _Software resources_:
 
 [Max/MSP](http://cycling74.com) / [CSound](http://www.csounds.com) / [RTCmix](http://rtcmix.org) / [ChucK](http://chuck.cs.princeton.edu) / [SuperCollider](http://supercollider.github.io) / [Tidal Cycles](https://tidalcycles.org/index.php/Welcome) / [PureData](http://puredata.info) / [Processing](http://processing.org) / [P5.js](http://p5js.org) / [Tone.js](https://tonejs.github.io) / [p5.func](https://idmnyu.github.io/p5.js-func/) / [Cinder](http://libcinder.org) / [OpenFrameworks](http://openframeworks.cc)
