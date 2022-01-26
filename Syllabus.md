@@ -69,7 +69,7 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (1/26):** Introductions. The ear and the air. The voice and the hand. The magnet and the wire. The numbers. [(CLASS NOTES)](https://docs.google.com/document/d/1FbQx2b0zAqkcnkYJGVlftqrRKmCZJwWgB_MXTrdcjU8/edit?usp=sharing)
+**[Week 1](https://docs.google.com/document/d/1FbQx2b0zAqkcnkYJGVlftqrRKmCZJwWgB_MXTrdcjU8/edit?usp=sharing) (1/26):** Introductions. The ear and the air. The voice and the hand. The magnet and the wire. The numbers. 
 
 **Week 2 (2/2):** Classic synthesis. Analog synthesizers and code-based audio toolkits.
 
