@@ -20,6 +20,8 @@ _Hardware resources_:
 
 [Electro-Smith](https://forum.electro-smith.com/)
 
+[The IDM Pedals Project](https://idmnyu.github.io/IDMPEDALS/)
+
 _Fun books to read_:
 
 Computer music books:
