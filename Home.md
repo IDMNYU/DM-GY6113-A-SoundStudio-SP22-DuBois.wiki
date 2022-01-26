@@ -14,7 +14,7 @@ _Hardware resources_:
 
 [Arduino](https://www.arduino.cc)
 
-[Electrosmith](https://forum.electro-smith.com/)
+[Electro-Smith](https://forum.electro-smith.com/)
 
 _Fun books to read_:
 
