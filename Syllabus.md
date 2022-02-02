@@ -71,7 +71,7 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **[Week 1](https://docs.google.com/document/d/1FbQx2b0zAqkcnkYJGVlftqrRKmCZJwWgB_MXTrdcjU8/edit?usp=sharing) (1/26):** Introductions. The ear and the air. The voice and the hand. The magnet and the wire. The numbers. 
 
-**Week 2 (2/2):** Classic synthesis. Analog synthesizers and code-based audio toolkits.
+**[Week 2](https://docs.google.com/document/d/1MvVD4nuz6Ek6WrcSUNEMH6qUV7sRTi3kXLky-lkTGD8/edit) (2/2):** Classic synthesis. Analog synthesizers and code-based audio toolkits.
 
 **Week 3 (2/9):** Sampling. Phonography, ROMplers, and granular synthesis.
 
