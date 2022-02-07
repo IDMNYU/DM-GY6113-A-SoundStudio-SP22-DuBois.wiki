@@ -6,7 +6,7 @@ _Assignments_:
 
 Listen to some [[music]].
 
-[Assignment One](https://vimeo.com/manage/videos/673834095): make some synth sounds! (Due 2/16)
+[Assignment One](https://vimeo.com/manage/videos/673834095): make some synth sounds! (Due 2/23)
 
 _Facilities resources_:
 
