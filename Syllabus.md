@@ -77,7 +77,7 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **[Week 4](https://docs.google.com/document/d/1HZKt4tMutTvW3kE_NFVTebsGK-BY_Uv1DjwpJCx6k7M/edit) (2/16):** Signal processing (time domain). Compressors, distortions, filters.
 
-**Week 5 (2/23):** Interfaces and control protocols. CV/Gate, MIDI, OSC.
+**[Week 5](https://docs.google.com/document/d/1yxiTpn6-nIBYvSgj8Fte6eynxzXpHAlaHCKblF2SQek/edit) (2/23):** Interfaces and control protocols. CV/Gate, MIDI, OSC.
 
 **Week 6 (3/2):** More signal processing (time domain). Modulation, delays, spatial effects.
 
