@@ -79,7 +79,7 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **[Week 5](https://docs.google.com/document/d/1yxiTpn6-nIBYvSgj8Fte6eynxzXpHAlaHCKblF2SQek/edit) (2/23):** Interfaces and control protocols. CV/Gate, MIDI, OSC.
 
-**Week 6 (3/2):** More signal processing (time domain). Modulation, delays, spatial effects.
+**[Week 6](https://docs.google.com/document/d/1LCd4QGuYJR5QfdDj6XFz2s61T0iM7YC2ZQHpuyfMkfA/edit) (3/2):** More signal processing (time domain). Modulation, delays, spatial effects.
 
 **Week 7 (3/9):** MIDTERM CRIT
 
