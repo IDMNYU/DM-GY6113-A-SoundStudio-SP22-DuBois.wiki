@@ -83,7 +83,7 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **Week 7 (3/9):** MIDTERM CRIT
 
-**Week 8 (3/23):** The frequency domain. The FFT, cross-synthesis, phase vocoders.
+**[Week 8](https://docs.google.com/document/d/1usOkIHMzvo_Uliq4jE7QkJ7ulhAYhXonrnijhaqWj2M/edit) (3/23):** The frequency domain. The FFT, cross-synthesis, phase vocoders.
 
 **Week 9 (3/30):** More interfaces and controls. Sequencing.
 
