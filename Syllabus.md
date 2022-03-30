@@ -85,7 +85,7 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **[Week 8](https://docs.google.com/document/d/1usOkIHMzvo_Uliq4jE7QkJ7ulhAYhXonrnijhaqWj2M/edit) (3/23):** The frequency domain. The FFT, cross-synthesis, phase vocoders.
 
-**Week 9 (3/30):** More interfaces and controls. Sequencing.
+**[Week 9](https://docs.google.com/document/d/1iVIHr8banjYYQVTz0lt34xWIp8XrwTCmBYpeOshN7gM/edit) (3/30):** More interfaces and controls. Sequencing.
 
 **Week 10 (4/6):** Algorithmic and generative composition.
 
